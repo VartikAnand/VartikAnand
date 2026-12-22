@@ -10,10 +10,12 @@
 </p>
 
 ## 📌 About
-- 💻 Full-Stack Developer at **Codeholic IT Services**: mobile apps and custom CMS platforms
-- 🚀 Building **LeanHive**, a SaaS product
-- 🧠 Backend and system design, from API to database
-- 🔎 Open to work: on-site / hybrid / remote
+
+- 💻 Full-Stack Developer
+- ⚡ Node.js & Python
+- 🚀 SaaS Development & AI Integration
+- 🧠 REST APIs & System Design
+- 🛠️ NestJS, FastAPI & Next.js
 
 ```http
 POST /v1/orders
